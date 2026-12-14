@@ -123,7 +123,8 @@ spendwise/
 - [ ] Dark mode
 
 ## 👨‍💻 Author
-**VEDANT** — [@vdnt-clash](https://github.com/vdnt-clash)
+**VANSU** - [@vansu21](https://github.com/vansu21)
+**VEDANT** - [@vdnt-clash](https://github.com/vdnt-clash)
 
 ## 📄 License
 MIT License
